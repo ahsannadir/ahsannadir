@@ -7,5 +7,3 @@
 <p align="center"><img src="https://prettygit.com/api/card?type=typing&amp;username=ahsannadir&amp;theme=sticker&amp;lines=AI%2FML+Engineer%3BIndie+Hacker%3BFounder&amp;v=12" alt="AI/ML Engineer" width="70%" /></p>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=py,ts,cpp,cloudflare,astro&amp;theme=dark" alt="Tech stack" width="60%" /></p>
-
-<p align="right"><sub>Made with <a href="https://prettygit.com">PrettyGit</a></sub></p>
